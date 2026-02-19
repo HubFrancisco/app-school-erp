@@ -1,0 +1,57 @@
+em 📝
+Realizar Nova Matrícula
+Selecione o aluno e configure seus planos e serviços.
+
+01.
+Selecionar Aluno
+Pesquisar Aluno por Nome *
+
+🔍 Digite para pesquisar...
+02.
+Informações de Ensino
+Ano Letivo *
+
+📅 Selecione o ano...
+Turma *
+
+Tipo de Matrícula
+
+🆕 1ª Matrícula
+Primeira vez na escola
+
+🔄 Renovação
+Aluno já matriculado
+03.
+Responsáveis Legais
++ Adicionar
+
+Usar Responsável Existente
+Pesquisar Responsável
+
+Grau Parentesco *
+
+Paretesco...
+
+Responsável Principal
+04.
+Plano de Alimentação
+
+🚫 Sem alimentação incluída
+
+05.
+Serviços Adicionais
+1 Disponíveis
+06.
+Desconto Familiar (Irmãos)
+Selecione se este aluno possui irmãos que também estudam (ou estudarão) na escola. O desconto será aplicado automaticamente se os irmãos estiverem ativos.
+
+Adicionar Irmãos (Opcional)
+Francisco Joaquimfrancisco joaquim luisJoão Exemplo
+Digite o nome do aluno para pesquisar.
+
+
+07.
+Documentos Entregues
+7 Tipos
+Confirmar Matrícula 🚀
+Cancelar. em criar matricula deve conter a cobrança de propina da pedagogicopaymente. e fazer o calculo total de tudo preco do curso, preco da taxa da matricula e preco dos serviços adicionais e preço da matrimatrícula,  e remove o ana lectivo da tabela matricula e adiciona relacionamento com academicprogram. deve pegar o ultrimo regiso da academicprogram referente ao nivel de ensino da turma. adiciona a logica referente no edit.
